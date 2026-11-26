@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integración API REST - JSONPlaceholder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Integración con API REST</h1>
+        <p>Página que consume la API pública <strong>JSONPlaceholder</strong></p>
+    </header>
+
+    <main>
+
+        <section class="tarjeta">
+            <h2>1. Listar usuarios (GET)</h2>
+            <button id="btnUsuarios">Cargar usuarios</button>
+            <div id="resultadoUsuarios" class="resultado"></div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>2. Publicaciones de un usuario (GET)</h2>
+            <label for="idUsuario">ID del usuario (1 a 10):</label>
+            <input type="number" id="idUsuario" min="1" max="10" value="1">
+            <button id="btnPublicaciones">Buscar publicaciones</button>
+            <div id="resultadoPublicaciones" class="resultado"></div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>3. Comentarios de una publicación (GET)</h2>
+            <label for="idPublicacion">ID de la publicación (1 a 100):</label>
+            <input type="number" id="idPublicacion" min="1" max="100" value="1">
+            <button id="btnComentarios">Ver comentarios</button>
+            <div id="resultadoComentarios" class="resultado"></div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>4. Crear publicación (POST)</h2>
+            <form id="formPublicacion">
+                <label for="tituloPublicacion">Título:</label>
+                <input type="text" id="tituloPublicacion" required>
+
+                <label for="textoPublicacion">Contenido:</label>
+                <textarea id="textoPublicacion" rows="3" required></textarea>
+
+                <button type="submit">Crear publicación</button>
+            </form>
+            <div id="resultadoCrearPublicacion" class="resultado"></div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>5. Crear comentario (POST)</h2>
+            <form id="formComentario">
+                <label for="nombreComentario">Nombre:</label>
+                <input type="text" id="nombreComentario" required>
+
+                <label for="emailComentario">Email:</label>
+                <input type="email" id="emailComentario" required>
+
+                <label for="textoComentario">Comentario:</label>
+                <textarea id="textoComentario" rows="3" required></textarea>
+
+                <button type="submit">Enviar comentario</button>
+            </form>
+            <div id="resultadoCrearComentario" class="resultado"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto DAW - API usada: https://jsonplaceholder.typicode.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
